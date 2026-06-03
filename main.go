@@ -20,6 +20,7 @@ func main() {
 	flag.Parse()
 
 	status := run(ctx, cancel, *httpPort, *dataDir)
+
 	cancel()
 	os.Exit(status)
 }
